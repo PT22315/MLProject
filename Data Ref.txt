@@ -1,0 +1,21 @@
+student_study_dataset
+from ChatGPT
+
+Column	ความหมาย
+student_id	รหัสนักเรียน
+study_hours_per_week	ชั่วโมงอ่านหนังสือต่อสัปดาห์
+attendance_percent	เปอร์เซ็นต์การเข้าเรียน
+sleep_hours_per_day	ชั่วโมงนอนต่อวัน
+previous_grade	เกรดก่อนหน้า (A,B,C,D)
+final_score	คะแนนสุดท้าย
+
+customer_purchase_dataset
+from ChatGPT
+
+Column	ความหมาย
+customer_id	รหัสลูกค้า
+age	อายุลูกค้า
+monthly_income	รายได้ต่อเดือน
+website_visits_per_month	จำนวนครั้งที่เข้าเว็บต่อเดือน
+time_on_site_minutes	เวลาที่ใช้บนเว็บไซต์ (นาที)
+purchased	ซื้อสินค้า (1 = ซื้อ, 0 = ไม่ซื้อ)
